@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="vietport" content="width-device-width", initial-scale="1.0">
+    <title>Employee Directory</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+
+    <form action="/logout" method="POST">
+        <button type="submit">Logout</button>
+    </form>
+
+    <h1>Confidential Information</h1>
+    <p>Restricted executive records.</p>
+
+    <p>
+        The executive dashboard uses a legacy greeting system.
+        It's input handling hasn't been reviewed since the
+        personalization feature was introduced.
+    </p>
+
+    <hr>
+
+    <h2>Archived Records</h2>
+    <p>Record 001: {{ flag1 }}</p>
+    <p>Record 002: {{ flag2 }}</p>
+
+    <hr>
+
+    <h2>Executive Records</h2>
+
+    <p>
+        Notice: The executive personalization engine
+        remains active. Current records are not included in
+        the legacy section.
+    </p>

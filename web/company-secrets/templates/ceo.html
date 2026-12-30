@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="vietport" content="width-device-width", initial-scale="1.0">
+    <title>Employee Directory</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+
+    <form action="/logout" method="POST">
+        <button type="submit">Logout</button>
+    </form>
+
+    <div class="dashboard-container">
+        <h1>Executive Dashboard</h1>
+
+        <p>Welcome, {{ username }} </p>
+
+        <hr>
+
+        <h2>Executive Information</h2>
+        <p>Account Status: Active</p>
+        <p>Department: Executive Office</p>
+        <p>Access Level: Administrator</p>
+
+        <p>
+            Confidential Information:
+            <a href="/confidential">Access Here</a>
+        </p>
+
+        <hr>
+
+        <h2>System Information</h2>
+        <p>Dashboard Version: 2.4.1</p>
+        <p>Personalization: Enabled</p>
+    </div>
+
+</body>
+</html>

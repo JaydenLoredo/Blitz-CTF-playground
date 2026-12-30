@@ -1,0 +1,11 @@
+services:
+  web:
+    build: .
+    container_name: company-secrets
+    ports:
+      - "5000:5000"
+    environment:
+      SECRET_KEY: "${SECRET_KEY:?Missing secret key}"
+      REAL_CTF_FLAG: "${REAL_CTF_FLAG:?Missing real flag}"
+      CEO_USERNAME: "${CEO_USERNAME:?Missing CEO username}"
+      CEO_PASSWORD: "${CEO_PASSWORD:?Missing CEO password}"
